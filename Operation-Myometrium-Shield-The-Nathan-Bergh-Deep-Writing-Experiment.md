@@ -1,5 +1,7 @@
 # Welcome to the Nathan-Bergh-machine-learned-author wiki homepage!
 
+[Thank You Christian League of Teen Moms Against Child Execution - Animated Poorly](https://drive.google.com/file/d/1ZwyXGCMyQ4H9HcGK4Wij6RY3rFJ5XlX1/view?usp=sharing)
+
 ## Well a sample of what type of style that I am at least trying to get tensorflow to emulate. It hurts to read, but it
 ## is cogent if you are talking the terms of what you would find in a schizoid personality. The first fruits that the Python are just a bunch of jumbled vocab. Nathan's persona can switch from a thick phonetically spelled drawl, to an eloquent discourse on the deeper meaning of life and even the soul.
 
